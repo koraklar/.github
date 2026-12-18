@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=2">
-    <img src="assets/banner-light.svg?v=2" width="100%" alt="Stevanta. AI agent teams for incidents and engineering work, on your own servers.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=3">
+    <img src="assets/banner-light.svg?v=3" width="100%" alt="Koraklar. AI agent teams for incidents and engineering work, on your own servers.">
   </picture>
 </p>
 
-Stevanta gives each department its own team of AI agents. When an alert fires or a task arrives, the team collects
+Koraklar gives each department its own team of AI agents. When an alert fires or a task arrives, the team collects
 the evidence, weighs the likely causes and writes a short report that cites what it is based on. People stay in
 charge: they approve, correct and give a verdict, and the team learns from it.
 
@@ -28,6 +28,6 @@ charge: they approve, correct and give a verdict, and the team learns from it.
 
 ## Get started
 
-Releases and the list of updates live in [stevanta-ai/releases](https://github.com/stevanta-ai/releases).
+Releases and the list of updates live in [koraklar/releases](https://github.com/koraklar/releases).
 
 <!-- Contact: write to <contact email here> -->
