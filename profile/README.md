@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=3">
-    <img src="assets/banner-light.svg?v=3" width="100%" alt="Koraklar. AI agent teams for incidents and engineering work, on your own servers.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=4">
+    <img src="assets/banner-light.svg?v=4" width="100%" alt="Koraklar. AI agent teams for incidents and engineering work, on your own servers.">
   </picture>
 </p>
 
